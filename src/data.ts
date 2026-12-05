@@ -218,7 +218,7 @@ export const resumeSections: ResumeSection[] = [
     type: "timeline",
     items: [
       {
-        title: "Uttarakhand Technical University (Tula's Institute of Dehradun)",
+        title: "Uttarakhand Technical University (Tula's Institute Dehradun)",
         meta: "Sep. 2022 – Aug 2026",
         bullets: [
           "Bachelor of Technology in Information Technology",
