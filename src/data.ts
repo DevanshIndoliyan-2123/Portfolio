@@ -44,8 +44,8 @@ export const socials: Social[] = [
 
 export interface Service { title: string; text: string; icon: IconType }
 export const aboutText: string[] = [
-  "I'm a Computer Science graduate with a strong foundation in Backend Development. I have hands-on experience with Java, Spring Boot, Spring Security, and JPA, and I've built RESTful APIs and backend applications.",
-  "I understand the importance of secure authentication and authorization, and I've implemented login and registration flows and OAuth 2.0 in my projects. I also have a basic foundation in multithreading and a focus on writing clean, maintainable code. Alongside backend skills, I have working knowledge of frontend technologies, which helps me integrate APIs smoothly with the UI. This lets me collaborate effectively with frontend developers, designers, and other backend engineers to deliver reliable, scalable systems.",
+  "I'm a Computer Science graduate with a strong foundation in backend development. I have hands-on experience with Java, Spring Boot, Spring Security, and JPA, and I've built RESTful APIs and backend applications.",
+"I've implemented secure authentication flows, including login, registration, and OAuth 2.0, and I write clean, maintainable code with a working knowledge of multithreading. I also have basic frontend skills, which help me integrate APIs smoothly with the UI and collaborate effectively with frontend developers, designers, and fellow backend engineers.",
 ];
 export const services: Service[] = [
   { title: "Development",
